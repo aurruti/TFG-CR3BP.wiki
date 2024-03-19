@@ -20,6 +20,8 @@ On the other hand, data from relevant steps is stored in a folder (called “dat
 > * TransfersL1.py
 > * TransfersL2.py
 
+# Files and Structure
+
 ![code_flowchart](https://github.com/aurruti/TFG-CR3BP/assets/110408520/398f95db-c025-40f1-9e54-bf2aa64fc76d)
 
 For convenience, the figure depicts the code structure to obtain the objective, optimized transfer paths from L1 and L2 to L4 and L5. The resulting data from the code’s execution is structured in the following manner:
