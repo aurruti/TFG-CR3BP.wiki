@@ -1,4 +1,3 @@
-# aux_functions.py
 aux_functions.py is the backbone of all the developed code. A description of the inputs, outputs, needs, and other relevant information regarding every developed function is included here for easier understanding of the code.
 
 ## load\_basic\_data 
