@@ -2,7 +2,7 @@ This python code base was developed for the final thesis of my bachelor's degree
 
 [TFG_Thesis.pdf](https://github.com/aurruti/TFG-CR3BP/files/14654138/TFG_Thesis.pdf)
 
-Do remember to take a look at the README file for terms of usage!
+Do remember to have a look at the README file for terms of usage!
 
 # The Codebase
 For the code of this thesis, Python version 3.10.7 has been used, along commonly used libraries to ease coding: NumPy, SciPy, and MatPlotLib. The developed code for this thesis is modular at its core. This is to mean that the code is structured in a way to be reusable for other need, by implementing very broad functions that may be used for a variety of needs. For instance, the mass parameter (μ) is just an input from NASA-JPL that is stored in the GMdata.txt data file, but it could theoretically be changed for any other mass parameter of choice. The Python file that contains the whole set of functions is the conveniently named aux_functions.py file, from where the rest of the code calls the functions needed to obtain the desired results.
