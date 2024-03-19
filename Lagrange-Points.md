@@ -1,0 +1,2 @@
+# Lagrange\_Points.py
+This Python code solves the quintic equations to find the exact location of the Lagrange Points of interest. For enhanced usability, the individual functions to find each Lagrange Point have been defined, so they can be imported by a third party.
